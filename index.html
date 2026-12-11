@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xulab | Sun Yat-sen University</title>
+  <style>
+    :root { color-scheme: light; --ink: #163e37; --paper: #f9f8f1; --line: #cbcec2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 "Work Sans", Arial, sans-serif; }
+    header, main, footer { width: min(1150px, 90%); margin: auto; }
+    header, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.3em; }
+    header { justify-content: space-between; padding: 22px 0; }
+    .brand, h1, h2, h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; }
+    .brand { font-size: 1.55rem; }
+    a { color: inherit; text-underline-offset: .25em; }
+    nav a, .brand { text-decoration: none; }
+    nav a:hover, .brand:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #bd701a; outline-offset: 4px; }
+    .hero { position: relative; isolation: isolate; overflow: hidden; padding: clamp(30px,6vw,84px); background: #153e37; color: #faf9ee; }
+    .hero::after { content: ""; position: absolute; z-index: -1; width: 65%; height: 190%; right: -20%; top: -50%; transform: rotate(-17deg); border-radius: 48%; background: repeating-radial-gradient(ellipse at 57% 52%, transparent 0 11px, #83a88880 12px, transparent 13px 18px); }
+    h1 { font-size: clamp(2.7rem,6vw,5.3rem); line-height: 1.04; letter-spacing: -.035em; max-width: 13ch; margin: 12px 0 24px; }
+    .hero p { max-width: 48ch; }
+    .hero a { display: inline-block; margin-top: 12px; }
+    section { padding: 36px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: 2.3rem; line-height: 1.12; margin: 0 0 22px; }
+    h3 { font-size: 1.5rem; margin: 0 0 8px; line-height: 1.25; }
+    p { margin: 0 0 .65em; }
+    .topics { display: grid; grid-template-columns: repeat(2,1fr); gap: 4%; }
+    .topics article { border-top: 3px solid #87a38b; padding-top: 18px; }
+    .detail { display: grid; grid-template-columns: 32% 1fr; gap: 2%; }
+    footer { padding: 22px 0; text-align: right; }
+    @media (max-width: 650px) {
+      nav { gap: .85em; font-size: .94rem; }
+      .topics, .detail { grid-template-columns: 1fr; gap: 20px; }
+      .detail h2 { margin: 0; }
+      .hero::after { opacity: .35; right: -38%; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top">Xulab</a>
+    <nav aria-label="Main navigation"><a href="#about">About us</a><a href="#news">News</a><a href="#research">Research</a><a href="#team">Team</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="about">
+      <p>School of Life Sciences &middot; Sun Yat-sen University</p>
+      <h1>What makes cells different?</h1>
+      <p>At Xulab, we combine single-cell sequencing with computational biology to understand how differences between cells arise and how they shape biological function.</p>
+      <a href="#research">Explore our research &darr;</a>
+    </section>
+    <section class="detail" id="news">
+      <h2>Lab news</h2>
+      <!-- Add each update here with its date, an English headline and the original WeChat article URL. -->
+      <p><a href="https://lifesciences.sysu.edu.cn/zh-hans/teacher/1073">Doctoral and postdoctoral opportunities at Xulab</a><br>Recruitment details on the School of Life Sciences website (in Chinese).</p>
+    </section>
+    <section id="research"><h2>Research</h2>
+      <div class="topics">
+        <article><h3>Olfactory neurons</h3><p>How do epigenetic differences between mouse olfactory neurons contribute to their distinct identities and connections?</p></article>
+        <article><h3>Molecular evolution</h3><p>We use comparative and functional genomics to study how complex traits evolve and how genes shape neuroimmune function.</p></article>
+        <article><h3>Mitochondrial mutations</h3><p>Single-cell multiomics lets us trace how mitochondrial mutations vary among cells, how they are inherited and how they affect cell function.</p></article>
+        <article><h3>Regulatory DNA design</h3><p>We study how generative AI can help design DNA elements that regulate where and when genes are expressed.</p></article>
+      </div>
+    </section>
+    <section class="detail" id="team"><h2>Team</h2><div><h3>Jin Xu, PhD</h3><p>Professor and Principal Investigator</p><a href="https://lifesciences.sysu.edu.cn/zh-hans/teacher/1073">Faculty profile</a></div></section>
+    <section class="detail" id="publications"><h2>Publications</h2><p><a href="https://lifesciences.sysu.edu.cn/zh-hans/teacher/1073">View selected publications on Jin Xu's faculty profile</a></p></section>
+    <section class="detail" id="contact"><h2>Contact</h2><p>School of Life Sciences, Sun Yat-sen University<br><a href="mailto:xujin7@mail.sysu.edu.cn">xujin7@mail.sysu.edu.cn</a></p></section>
+  </main>
+  <footer><a href="#top">Back to top &uarr;</a></footer>
+</body>
+</html>
